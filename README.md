@@ -27,16 +27,5 @@ and order items.
 - Triggers
 - Subqueries
 
-## How to Use
-1. Run the SQL file (BSIP.sql) in MySQL
-2. Database `sales_db` will be created
-3. Tables and triggers will be auto-generated
-4. Sample data is included for testing
-
-## Future Scope
-- Python integration (Flask / FastAPI)
-- REST APIs for orders & customers
-- Dashboard for sales insights
-
 ## Author
 Hiral Rikhye
